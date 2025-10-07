@@ -1,0 +1,12 @@
+# Arquivos de cache e configurações do Visual Studio
+.vs/
+
+# Pastas de compilação
+[Bb]in/
+[Oo]bj/
+
+# Arquivos de configuração de usuário
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
